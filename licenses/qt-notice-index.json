@@ -1,0 +1,1538 @@
+[
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/pyside-setup/2f18f95869c7-Apache-2.0.txt",
+    "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/pyside-setup/fa2a2ca3fae4-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/pyside-setup/44947c2698b3-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/pyside-setup/7316f6b08852-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/pyside-setup/7a06bdc52cea-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/pyside-setup/2610148e009b-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/pyside-setup/cb652b8ae519-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/pyside-setup/eec85a6f29b7-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/datavisualization/graphgallery/data/license.txt",
+    "included_path": "qt-source-notices/pyside-setup/506c33ef3fa5-license.txt",
+    "sha256": "fb5cbaf2315c9d953bd067b53c8359c6b0e420c05622f85bdb8802872bdf1d72"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/demos/colorpaletteclient/icons/qt_attribution.json",
+    "included_path": "qt-source-notices/pyside-setup/8c6a5623eb00-qt_attribution.json",
+    "sha256": "0fc8a47af683b437b267e999508080e8cb1ed6fe0ae82c450bc702387694079e"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/graphs/3d/widgetgraphgallery/data/license.txt",
+    "included_path": "qt-source-notices/pyside-setup/aa6f5d266332-license.txt",
+    "sha256": "fb5cbaf2315c9d953bd067b53c8359c6b0e420c05622f85bdb8802872bdf1d72"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/webenginequick/nanobrowser/icons/3rdparty/COPYING",
+    "included_path": "qt-source-notices/pyside-setup/11798186d27a-COPYING",
+    "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json",
+    "included_path": "qt-source-notices/pyside-setup/64257a878b99-qt_attribution.json",
+    "sha256": "be9cc206afd6d7f1a77daa7bb169a8f4734158789ccc5eeaf4fe276bff81cfa4"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/webenginewidgets/simplebrowser/data/3rdparty/COPYING",
+    "included_path": "qt-source-notices/pyside-setup/d79ed3617f51-COPYING",
+    "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/examples/webenginewidgets/simplebrowser/data/3rdparty/qt_attribution.json",
+    "included_path": "qt-source-notices/pyside-setup/43f7814f9cc6-qt_attribution.json",
+    "sha256": "e99ffa34182e6e1f4deb0dbcd261201acc1dfb507b5bbb649a8c5f1580523e65"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/pyside6/COPYING",
+    "included_path": "qt-source-notices/pyside-setup/0eb727701653-COPYING",
+    "sha256": "3700b1c56fae3813dfaaef1cba101b6ec108167f36b19f4b2cc8824cc829aa2b"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/ApiExtractor/COPYING",
+    "included_path": "qt-source-notices/pyside-setup/902055210161-COPYING",
+    "sha256": "9bf82b3636570e28118ee558ddab479b8f183d3e20327b7685a7479df52d6493"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/COPYING",
+    "included_path": "qt-source-notices/pyside-setup/24b2f1a5de91-COPYING",
+    "sha256": "9bf82b3636570e28118ee558ddab479b8f183d3e20327b7685a7479df52d6493"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/COPYING.libsample",
+    "included_path": "qt-source-notices/pyside-setup/fbc2ee14fd7a-COPYING.libsample",
+    "sha256": "902847d35abac99283b01c6bdd6f358d361de6bb1473c931756af8d68b890b2b"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/COPYING.libshiboken",
+    "included_path": "qt-source-notices/pyside-setup/723e70aeb589-COPYING.libshiboken",
+    "sha256": "902847d35abac99283b01c6bdd6f358d361de6bb1473c931756af8d68b890b2b"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/libshiboken/qt_attribution.json",
+    "included_path": "qt-source-notices/pyside-setup/3e0bf06f56f3-qt_attribution.json",
+    "sha256": "056d368770a9ff66d85dd5209afabee964e3095659ea715396409328bc27ba6b"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json",
+    "included_path": "qt-source-notices/pyside-setup/35fdb9c84e29-qt_attribution.json",
+    "sha256": "093d38e8ec6d682433d286bdba94777f2f55797937e725bc40e1526c41e2dda1"
+  },
+  {
+    "source_archive": "pyside-setup-everywhere-src-6.8.3.tar.xz",
+    "original_path": "pyside-setup-everywhere-src-6.8.3/tools/license_check.py",
+    "included_path": "qt-source-notices/pyside-setup/eed17c9590c1-license_check.py",
+    "sha256": "60a8f466a365c20acaf3e5947f3db596956e4a8ccac951d3143b09c385228fbb"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/AFL-2.1.txt",
+    "included_path": "qt-source-notices/qtbase/22a624fd0107-AFL-2.1.txt",
+    "sha256": "93bb4f7417aa775bab9026cc3d0af28aeb64451fc5a8ec651876785edd8eaf9b"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/qtbase/ee9ed60902de-Apache-2.0.txt",
+    "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/BSD-2-Clause.txt",
+    "included_path": "qt-source-notices/qtbase/7fc0da00963d-BSD-2-Clause.txt",
+    "sha256": "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtbase/75eda633630b-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/BSD-4-Clause.txt",
+    "included_path": "qt-source-notices/qtbase/76b2545ea0ef-BSD-4-Clause.txt",
+    "sha256": "83faa0d205c316ce3efeafee465b6a165914fb29595968c08dc6437021b7b6fd"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/BSL-1.0.txt",
+    "included_path": "qt-source-notices/qtbase/397f4e4bf87d-BSL-1.0.txt",
+    "sha256": "3abd6471b9a9a08d65ce771143f8e278bb4c1aeb10c1c2d476935a6b049653f5"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Bitstream-Vera.txt",
+    "included_path": "qt-source-notices/qtbase/a7ef790439d9-Bitstream-Vera.txt",
+    "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/CC0-1.0.txt",
+    "included_path": "qt-source-notices/qtbase/d3f497b7358b-CC0-1.0.txt",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/FTL.txt",
+    "included_path": "qt-source-notices/qtbase/403540e1c667-FTL.txt",
+    "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtbase/92a66a535649-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtbase/b042a49d3671-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/GPL-2.0-or-later.txt",
+    "included_path": "qt-source-notices/qtbase/02614f10384a-GPL-2.0-or-later.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtbase/19392417e249-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/HPND.txt",
+    "included_path": "qt-source-notices/qtbase/e84246546145-HPND.txt",
+    "sha256": "67ac968431270291f5e9cd3ed76705e1169f57082ee102093b2543b28cef63cf"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/IJG.txt",
+    "included_path": "qt-source-notices/qtbase/dbfb94472b0e-IJG.txt",
+    "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/IPL-1.0.txt",
+    "included_path": "qt-source-notices/qtbase/b61971ad3d79-IPL-1.0.txt",
+    "sha256": "d5328e672fb1bff47ee18e890784541453380081cf3771bb7b3c06fc19c7d503"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Imlib2.txt",
+    "included_path": "qt-source-notices/qtbase/60349995b029-Imlib2.txt",
+    "sha256": "8846f2baba1a7f4c36f7ca19a923a000d8a21afa37cf0fe006f6ce88a6058a89"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtbase/cab8828f9b6b-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Libpng.txt",
+    "included_path": "qt-source-notices/qtbase/14c929b32975-Libpng.txt",
+    "sha256": "58fe669792f9b4e0740bf75ecfe90b5326128bb2ce7e27e1c342abd9db4d8ea6"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+    "included_path": "qt-source-notices/qtbase/14e5a25bf7f1-LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+    "sha256": "0526625fcc746a42d3f19a0ab357d3dc8479fdbe3bfd168825498f50215c7a63"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LicenseRef-ICC-License.txt",
+    "included_path": "qt-source-notices/qtbase/9a116fe7075d-LicenseRef-ICC-License.txt",
+    "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+    "included_path": "qt-source-notices/qtbase/c86367789e22-LicenseRef-Lcs-Telegraphics.txt",
+    "sha256": "c10225ebbd5191bfdd761b0d7752c785f2453ab665d6c454473fb12d254668aa"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtbase/72f8c559a258-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+    "included_path": "qt-source-notices/qtbase/7ae57d8fee6e-LicenseRef-SHA1-Public-Domain.txt",
+    "sha256": "65d86b8ec6b1cd8b8f6e64fd8710274ba00d6a3c520e00dfdcd1c3d2071f3305"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Linux-syscall-note.txt",
+    "included_path": "qt-source-notices/qtbase/478917a446aa-Linux-syscall-note.txt",
+    "sha256": "3f9e477523febab58de8b716ccfbcf02e6ef1c8e7728953905e8558637abe2a9"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/MIT-Khronos-old.txt",
+    "included_path": "qt-source-notices/qtbase/449540e0aa9d-MIT-Khronos-old.txt",
+    "sha256": "3c58021633974f9ed3c3d445a374240a5244fd039628f4d7f6f3e674bc8e6694"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/MIT-open-group.txt",
+    "included_path": "qt-source-notices/qtbase/965e0812ec70-MIT-open-group.txt",
+    "sha256": "c55d2ab72d8a4f9e9cd8fbd1379268e575e8cfa16874affa5899b75a6d754514"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/MIT.txt",
+    "included_path": "qt-source-notices/qtbase/a3a12979263e-MIT.txt",
+    "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/MPL-2.0.txt",
+    "included_path": "qt-source-notices/qtbase/6696f0152f20-MPL-2.0.txt",
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qtbase/4e7e56da7f2d-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/SPL-1.0.txt",
+    "included_path": "qt-source-notices/qtbase/66102eafc003-SPL-1.0.txt",
+    "sha256": "f58f2f30909982445f97f1a61667261920a7caeab21ef5bea1b740f5b144d141"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Unicode-3.0.txt",
+    "included_path": "qt-source-notices/qtbase/6cb337653317-Unicode-3.0.txt",
+    "sha256": "80bb6294022d8764adb36a9d65ebb6bd94efb1865918a71e31e6c247607d7634"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/X11.txt",
+    "included_path": "qt-source-notices/qtbase/f64ac712cdd1-X11.txt",
+    "sha256": "e2936c6509784b4f0ec27bac74182393866fad9422b29a70e085ff14aba87193"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Xerox.txt",
+    "included_path": "qt-source-notices/qtbase/508f698551a2-Xerox.txt",
+    "sha256": "b6bc52205d01e10cf43dbb7b8aec06dcaa3b21d1486e7c9c0bec329ee8244d8d"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/Zlib.txt",
+    "included_path": "qt-source-notices/qtbase/1fcfb6797e92-Zlib.txt",
+    "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/blessing.txt",
+    "included_path": "qt-source-notices/qtbase/7b5cd89cc31e-blessing.txt",
+    "sha256": "592db1199aab67aafe4515db9808b420db122083807c5329b2f061951e79acbe"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/LICENSES/libpng-2.0.txt",
+    "included_path": "qt-source-notices/qtbase/2eed729571f8-libpng-2.0.txt",
+    "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS",
+    "included_path": "qt-source-notices/qtbase/4a41c0ffef5e-COPYING-CMAKE-SCRIPTS",
+    "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/cmake/3rdparty/extra-cmake-modules/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/b85131d4f993-qt_attribution.json",
+    "sha256": "1723ec7150c2181f373795feb78e2c1bcd1ec1d748471e4e02048c2b32489157"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS",
+    "included_path": "qt-source-notices/qtbase/a69fd8ba60de-COPYING-CMAKE-SCRIPTS",
+    "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/cmake/3rdparty/kwin/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/6d31031ef85d-qt_attribution.json",
+    "sha256": "598cb7392971e68ca71039ce3a8063e4fc4504a170d7ad4b80b73857511376a3"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/9aa7e7ce6f3c-LICENSE.txt",
+    "sha256": "1b3941c52b26d42c510afbdf205a8b96a6d64f5a7b8ebff0287979fd91dfd52f"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/D3D12MemoryAllocator/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/c80f074519dd-qt_attribution.json",
+    "sha256": "182d7e5ed90dc592b01a50635c85f4039ca6f25f88ec4700b08faf6f07fda09e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/a059f424f8f5-LICENSE.txt",
+    "sha256": "846d97c8b74ccaa92b9ad031140a04363b3b3985f318094552f297b8bda1c68e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/VulkanMemoryAllocator/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/97170a6d7aab-qt_attribution.json",
+    "sha256": "d00a867e3df29e108bd60194dcad6da8d9ea89d185c8afd93a00429628156346"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/android/LICENSE",
+    "included_path": "qt-source-notices/qtbase/b884152021b8-LICENSE",
+    "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/android/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/242e35825aef-qt_attribution.json",
+    "sha256": "120710d661892ceb44a94556c56998795372334674c79710947282e8279ef415"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/blake2/COPYING",
+    "included_path": "qt-source-notices/qtbase/944c237e4a62-COPYING",
+    "sha256": "4103f471877ed0bae500752c5fcd7ecca409d4a4a8dc2ad40437daba60f1a2bc"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/blake2/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/d9e3cadbba2a-qt_attribution.json",
+    "sha256": "bab552307bdd03ed9a4cf7f8f1397c3d18d4dbee19ee576033284104785245be"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/double-conversion/LICENSE",
+    "included_path": "qt-source-notices/qtbase/aa88840dce37-LICENSE",
+    "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/double-conversion/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/1d174e5b4c09-qt_attribution.json",
+    "sha256": "b68e633437cce59dec970776f5c4d3b9fc39c5d9edaec03e8894591a6721d1ed"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/easing/LICENSE",
+    "included_path": "qt-source-notices/qtbase/911cdcbb2f75-LICENSE",
+    "sha256": "92fac99458f1754b73edf50f9c9983e0efaa06ad96e2afd5e538c79f45b4b191"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/easing/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/2e8715cf86b4-qt_attribution.json",
+    "sha256": "77d67a1db5882bb0b9a1278b014885bee45a4c059d1da9f835b6da5bc4b9c93d"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/forkfd/LICENSE",
+    "included_path": "qt-source-notices/qtbase/a8b7a7a28f83-LICENSE",
+    "sha256": "d0d683ae18e78fbef90eb41168fb781920da2d12bf80704490f0882915c18ae0"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/forkfd/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/73c378cce5c1-qt_attribution.json",
+    "sha256": "525fd890017a3966f542da42a9ff0ca2a0d71bc45f80a4871de3e0bd0f612612"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/freetype/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/27f26962c122-LICENSE.txt",
+    "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/freetype/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/c227553e05b9-qt_attribution.json",
+    "sha256": "3bb2eabc9379310a420ec2461e85a3224396cf8ba15fd53591d770ca16715553"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/gradle/LICENSE",
+    "included_path": "qt-source-notices/qtbase/40dadbc43c34-LICENSE",
+    "sha256": "9536d88ea948603d18e232a13f5958d67807cd80828036b082bff171d2cf0703"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/gradle/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/83ccb8097be1-qt_attribution.json",
+    "sha256": "d8950522e452e35c44d3660ddefff2f28f2dd342b500a4acb8fe1b9997627849"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/harfbuzz-ng/COPYING",
+    "included_path": "qt-source-notices/qtbase/64ef8cf88fd7-COPYING",
+    "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/harfbuzz-ng/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/8e1d29516c39-qt_attribution.json",
+    "sha256": "c998c9784a4a0021c2f68632a9e8cd5589dbc7f7336feeb156a4240b6b32d718"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/iaccessible2/LICENSE",
+    "included_path": "qt-source-notices/qtbase/83099df96b79-LICENSE",
+    "sha256": "603fb8e9a443c95cb56c0e458a0ad17fdcadfc5bbb7e580d2199ee0145882746"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/iaccessible2/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/dc3aba1e15df-qt_attribution.json",
+    "sha256": "fc3b6c3aceeb15b92302e1375aa8f48a692b39ce5250458e88ae137cef2922c6"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/icc/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/af71f68125e2-LICENSE.txt",
+    "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/icc/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/459e2d8e79b0-qt_attribution.json",
+    "sha256": "509da9bd2b3f769c730aa4627b1080d65f39b0ecd4130111c9e1122e13cd35b5"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libjpeg/COPYRIGHT.txt",
+    "included_path": "qt-source-notices/qtbase/bd5842f55131-COPYRIGHT.txt",
+    "sha256": "f26a2c0b6c1ab7e40444de31cc5b112a534cc589d6fd9b93620054e9692b81c6"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libjpeg/LICENSE",
+    "included_path": "qt-source-notices/qtbase/8ef3610c4bd5-LICENSE",
+    "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libjpeg/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/23e5a585c9d3-qt_attribution.json",
+    "sha256": "874587f89655d70e9926048b2c9f4f2c15f8795dc64e4a492f753cee06ed6432"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libpng/LICENSE",
+    "included_path": "qt-source-notices/qtbase/d1d59d713532-LICENSE",
+    "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libpng/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/301103b61d01-qt_attribution.json",
+    "sha256": "2970938574023e02b60b5b7c75d21e11b7e4476cdc2c1a5386b01ac5bc678943"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libpsl/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/5359b0a1dda4-qt_attribution.json",
+    "sha256": "52d2286e673cdc88dd0b02db46352f994dac2c359e4632644dc4d595cf144ce7"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/libpsl/src/LICENSE.chromium",
+    "included_path": "qt-source-notices/qtbase/1225f52bb10a-LICENSE.chromium",
+    "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/md4/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/af0fdcd49ec6-qt_attribution.json",
+    "sha256": "34bda63a2fcc23c83f2e5364ccd394553b4baa505b1f79ded9cc2161c56a9b4c"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/md4c/LICENSE.md",
+    "included_path": "qt-source-notices/qtbase/af71edf52837-LICENSE.md",
+    "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/md4c/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/2926c9adec1f-qt_attribution.json",
+    "sha256": "59098b9262ac268e73495cb1b1603b5c899d5c532db6ca96e69ffac7062445f5"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/md5/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/eca09ebe091f-qt_attribution.json",
+    "sha256": "20b0f1b17ccd1bd5e8d763b1cdca4b095b8f0c037644b5ee18154536b7d8425e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/pcre2/LICENCE-SLJIT",
+    "included_path": "qt-source-notices/qtbase/9efc595b51f5-LICENCE-SLJIT",
+    "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/pcre2/LICENCE.md",
+    "included_path": "qt-source-notices/qtbase/79944a2b1929-LICENCE.md",
+    "sha256": "9cf7ac6976099a1d856826d3ef1b093bd6b84489dc6100628ac79e740cf9885a"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/pcre2/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/eb6a404fe58a-qt_attribution.json",
+    "sha256": "cb7ae8b37a3e8e1d2a20fbe44fc5306ed5cda404035a667fed56f7139636048e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/pixman/LICENSE",
+    "included_path": "qt-source-notices/qtbase/ce460e79c001-LICENSE",
+    "sha256": "942c4f2a80394d3f53599b8382e9f27349b95c45d92b69b84f26d404f4dd74a5"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/pixman/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/b590970abf68-qt_attribution.json",
+    "sha256": "f1dc159b63bf84a4c9c367e8ff79aa748b63f5fc622d5080c0a7ddd98ddc7ac7"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/rfc6234/LICENSE",
+    "included_path": "qt-source-notices/qtbase/aaf97867d019-LICENSE",
+    "sha256": "7ccebd514aaabc86192f957d773cebf06577c12fe9f25ecd419c6cac5da7a14c"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/rfc6234/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/dad01b34a4bf-qt_attribution.json",
+    "sha256": "fa24413bdc5015fc7fc84297fa17d4c8a598f8f7c76b9495a6e6b26a77b4a324"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/sha1/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/b67d0267ff72-qt_attribution.json",
+    "sha256": "53cab2c771f7f7ffbf6a58ff759e5846b746e91d98dfe467d5145edf8cd7d306"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/sha3/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/8e88573d006c-qt_attribution.json",
+    "sha256": "c14f8c923bdde00e14d52ac826475f29c690b0615337e641d818d3243eb26a87"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/siphash/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/2f50f4cc5d6c-qt_attribution.json",
+    "sha256": "8614947dfc0ca1d21aad2f88b4400598262ab8c08aa87c4f7acc0c2de6e5619e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/sqlite/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/3b71e1de3b19-qt_attribution.json",
+    "sha256": "0bb4312dfe1e3896713954accedb0ed50453268f0983a7c10fa5df038d2b7e89"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/tinycbor/LICENSE",
+    "included_path": "qt-source-notices/qtbase/c5728b4c84d9-LICENSE",
+    "sha256": "3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/tinycbor/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/00ab61accf7a-qt_attribution.json",
+    "sha256": "3cd7042c743868aa67d792b85cd1e113b02cfa5273ea727a5a40915c9163b377"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/wasm/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/df5ca2cab7d5-qt_attribution.json",
+    "sha256": "2019d37665bfb2ce7d4931d0bdf7427ea178919399cf37c0fef14a229144936b"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/wintab/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/72893a95c324-qt_attribution.json",
+    "sha256": "b879ea91b719531d45e1cfe33d2241d060a9260200bd91a09ada074b16063f9c"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/xcb/LICENSE",
+    "included_path": "qt-source-notices/qtbase/436cb38a363d-LICENSE",
+    "sha256": "82775191bc05f85b40404d77bb69b1edeaeb4033f48387e9e5eab4dd67f5d6f1"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/xcb/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/66e818866250-qt_attribution.json",
+    "sha256": "8bae8861957bc0168d586d24da6e8e93edceb11796811c5f614d211f4674d437"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/zlib/LICENSE",
+    "included_path": "qt-source-notices/qtbase/33533e65cd81-LICENSE",
+    "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/3rdparty/zlib/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/51b9f5c36dfb-qt_attribution.json",
+    "sha256": "6a37eaf51d8ebb7bd19e01a9a2334da8557409acb520ef6d1813c6d742771030"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/corelib/kernel/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/4fd78c24d36a-qt_attribution.json",
+    "sha256": "35639d420fb5aac3e5a702269e3cb8e9e18f5145dd36003ea6dee45ed4af4e2d"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/corelib/mimetypes/3rdparty/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/b603374a221d-qt_attribution.json",
+    "sha256": "45b454443cc0d5450fde18b76b555700dbff0937b925b8482290950330c9b370"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/corelib/text/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/8126bf56ff8e-qt_attribution.json",
+    "sha256": "6a2ac10d23f98e987a7176281cc1af6da01f5289a7b41a473e20f023a952c0e4"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/dbus/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/66b8a6f1cec4-qt_attribution.json",
+    "sha256": "c03e804fb402ad8ce4c2268cf2f820493a1c5c06d624fb61a24eaa0bc2fcb66d"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/opengl/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/d3885b0eaed7-qt_attribution.json",
+    "sha256": "50fcb16f440df6e7ea2778dbc81cc8caeb0dbd770daa4efddd125adacaa6cf36"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/painting/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/7ba1b2a17403-qt_attribution.json",
+    "sha256": "6827f1fec09e4a3c89381f0724c998243e412a56a47735ab5b899d470fb47ddf"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/rhi/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/2d96e09eb311-qt_attribution.json",
+    "sha256": "2f362dfbfb7d8f4b3998d3adde8d2f2124df588e6a48f177e335679fded585ed"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/text/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/90773da2582a-qt_attribution.json",
+    "sha256": "cc5c2eedae7d50df84088f1f73a7e3b4720eb3de07019e0ddcc97af74e631671"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/vulkan/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/99e4cb40b83c-LICENSE.txt",
+    "sha256": "5f618873b0cdd1e84c611c5529212c2524bfc887bdfd7d1f3b568bad3c649612"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/gui/vulkan/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/e8cb1ba20e6a-qt_attribution.json",
+    "sha256": "4dcb0c227ce6d6079c413e226d67f19a477338af1945de4d7c841ba992cf0505"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/plugins/platforms/cocoa/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/8aa5d5760d85-qt_attribution.json",
+    "sha256": "15d905306337542288d20aac31c3cffbcf28a488dba6236eab17cc8b86f51975"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testinternal/3rdparty/cmake/Copyright.txt",
+    "included_path": "qt-source-notices/qtbase/9422a7c9fdf2-Copyright.txt",
+    "sha256": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testinternal/3rdparty/cmake/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/520f886cbd17-qt_attribution.json",
+    "sha256": "f194ea33cf9b0d44615a6fa9eb4d45e7796b50cb0a88cdadf5d9b15745bf52f0"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/catch2/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/754060ba199d-LICENSE.txt",
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/catch2/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/54fcca3dc71a-qt_attribution.json",
+    "sha256": "9d48fa7b86e9b0412b699e0411815766914478592da5bbb614a45443c14504b0"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/cycle/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/d1ebd8a64c8a-LICENSE.txt",
+    "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/cycle/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/fd3cc19d6226-qt_attribution.json",
+    "sha256": "a3ff23399b7ece1a0c6a9696e4f8c671a495f92a74c9c53ea5b66f27bd56b056"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/linux/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/18a94f1d9c0f-LICENSE.txt",
+    "sha256": "ed71cfca021790f74094e9810f42e31288e7f43cf00c8d9ac8d6f904124bd815"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/linux/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/8a9a8d814a6c-qt_attribution.json",
+    "sha256": "44299f5c08474790c164e73894b81b650463f9e40121041cefdeebd9b5eb734c"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/valgrind/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/c04c54af1a30-LICENSE.txt",
+    "sha256": "ec72eebd6326165156787da828caaa18386489387aefaa073c9bd40b8b2a400e"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/src/testlib/3rdparty/valgrind/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/d9fe44d9b22e-qt_attribution.json",
+    "sha256": "9fab633484b2c78f3fdc789f0e9dfda493b425978d2164c06bf86f733bd878bf"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/tests/manual/rhi/shared/imgui/fonts/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/86b88aaa2dbb-LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/tests/manual/rhi/shared/imgui/imgui/LICENSE.txt",
+    "included_path": "qt-source-notices/qtbase/ac2424c802db-LICENSE.txt",
+    "sha256": "1b64b23b817e547982a86984685f5e9337695caa542753fb6f08d502d5208e38"
+  },
+  {
+    "source_archive": "qtbase-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtbase-everywhere-src-6.8.3/util/gradientgen/qt_attribution.json",
+    "included_path": "qt-source-notices/qtbase/eb3e55ea68fa-qt_attribution.json",
+    "sha256": "a25f10e47d2b7d9369486d94602ad01b60382b9f032cbbd6f465d87328d8b0e0"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/qtdeclarative/bc824b934031-Apache-2.0.txt",
+    "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/BSD-2-Clause.txt",
+    "included_path": "qt-source-notices/qtdeclarative/8115eb5bbe37-BSD-2-Clause.txt",
+    "sha256": "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtdeclarative/2de766a31f71-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/CC-BY-3.0.txt",
+    "included_path": "qt-source-notices/qtdeclarative/d1fcd667560f-CC-BY-3.0.txt",
+    "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/CC0-1.0.txt",
+    "included_path": "qt-source-notices/qtdeclarative/c95b809f2bde-CC0-1.0.txt",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtdeclarative/42b9de821ca7-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtdeclarative/21cdb1dec9ba-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtdeclarative/6bd42e4970c3-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtdeclarative/9a3cd3e642d3-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtdeclarative/698db365da99-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/MIT.txt",
+    "included_path": "qt-source-notices/qtdeclarative/b65ef911cf96-MIT.txt",
+    "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/OFL-1.1.txt",
+    "included_path": "qt-source-notices/qtdeclarative/3f979aa9b0bc-OFL-1.1.txt",
+    "sha256": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qtdeclarative/50b716df7435-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/LICENSES/Unlicense.txt",
+    "included_path": "qt-source-notices/qtdeclarative/629594b158af-Unlicense.txt",
+    "sha256": "ffc5ee3c1dca43a6aa11ec05d67358dadc66bcf47e0196823ea754c8dfdb1229"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/examples/quick/advancedtext/qt_attribution.json",
+    "included_path": "qt-source-notices/qtdeclarative/2d12e611430d-qt_attribution.json",
+    "sha256": "cdce174a9db045fd85de0c3e44f6efb5a0f3c2fb50afe7f9cb5011d6fd3d19da"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/examples/quick/quickshapes/weatherforecast/qt_attribution.json",
+    "included_path": "qt-source-notices/qtdeclarative/a9bc39354c8a-qt_attribution.json",
+    "sha256": "69a7e0608722f955c0c5cb54b4bf4feaf93fd172b162606017c9e2d96e9a6a4c"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/src/3rdparty/masm/LICENSE",
+    "included_path": "qt-source-notices/qtdeclarative/18f3e7057805-LICENSE",
+    "sha256": "9ba0c20a2972274f27e975d79ed3582e322d6891338266a52e2d3a9417fc0a72"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/src/3rdparty/masm/qt_attribution.json",
+    "included_path": "qt-source-notices/qtdeclarative/0d74df523ae7-qt_attribution.json",
+    "sha256": "41f6415212dc5a4b54ccd7cc686aeec520e0e03fc2a8e20b1328d342aa24e4e0"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/src/quickcontrols/material/LICENSE.ANGULARJS.txt",
+    "included_path": "qt-source-notices/qtdeclarative/20b9d700407b-LICENSE.ANGULARJS.txt",
+    "sha256": "a1c1daa9eec4db907907c0ccc42a4843bb996410f888b972a39fe152e829bc3d"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/src/quickcontrols/material/qt_attribution.json",
+    "included_path": "qt-source-notices/qtdeclarative/43acb61387f4-qt_attribution.json",
+    "sha256": "1d2599365ebd540d3d0ca202aed94fb56af074e4bc2486ac9395e0f4e856e4d6"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/LICENSE",
+    "included_path": "qt-source-notices/qtdeclarative/678a50234d68-LICENSE",
+    "sha256": "f9215fd81c507c12df8732c7450b1e09f8a5cbf5daa14cd7081f8aec70012c7f"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/lib/checks/license.py",
+    "included_path": "qt-source-notices/qtdeclarative/b6a25ccacf9a-license.py",
+    "sha256": "248999e80e164687cfac0eec81a90219fbe4d1b9734591ffad93e78a1c4921a9"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_1.js",
+    "included_path": "qt-source-notices/qtdeclarative/cc2e203e03ea-license_alternate_1.js",
+    "sha256": "f4b7221aae5134f1c49632613db250301e0d7271ab12895928199dfe73e02f09"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_2.js",
+    "included_path": "qt-source-notices/qtdeclarative/1213cbdc34db-license_alternate_2.js",
+    "sha256": "af4f46725cfe6cee6972f8c8d4ba4d84252080c42a64ed66fa860eb40a0813f8"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_3.js",
+    "included_path": "qt-source-notices/qtdeclarative/814817215c64-license_alternate_3.js",
+    "sha256": "c7b176ba691589cea57f3d9a545ccfdd3387d5617b328f44bb2e61ec787f3442"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_4,js",
+    "included_path": "qt-source-notices/qtdeclarative/a595ae9ba1e2-license_alternate_4_js",
+    "sha256": "a5c82b67ba59e65b8a85a2579cdf3102f0f051c3d99c9cd76472546198d3a624"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_5.js",
+    "included_path": "qt-source-notices/qtdeclarative/ac92250f7974-license_alternate_5.js",
+    "sha256": "93d76f5deee3747c0988eaa6be85aa61534420f2c9959b29137bf6feec7e3e0c"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_generated.js",
+    "included_path": "qt-source-notices/qtdeclarative/9b8da34000b3-license_generated.js",
+    "sha256": "022a0c4f83a6183c81e40428489ca89b8bd65b07b44d4efa0a9fe83bf1cf4e29"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_invalid_year.js",
+    "included_path": "qt-source-notices/qtdeclarative/fbd238032ab6-license_invalid_year.js",
+    "sha256": "2154ddc1ae2e3aecfb5a00247194223fcfd82dc6edab0677bf7a9e7607be08f5"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_missing.js",
+    "included_path": "qt-source-notices/qtdeclarative/9ecf473ed211-license_missing.js",
+    "sha256": "414897f2daa1eb14a05da2d5282ca85b526712ec5ae06070afb9524ba83fb510"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/manual/painterpathquickshape/LICENSE.OFL.txt",
+    "included_path": "qt-source-notices/qtdeclarative/9febbdb532aa-LICENSE.OFL.txt",
+    "sha256": "2d70f3c8e67111788366fa85b4c0bf42de29ea6653198ba65f4fe0fd22f5dcad"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/manual/quickcontrols/swipetoremove/fonts/LICENSE.txt",
+    "included_path": "qt-source-notices/qtdeclarative/aafdd8b32427-LICENSE.txt",
+    "sha256": "92a70e3777d010b863fb4519a7d474a9b29383de58e7898d7b77c1e3295acb7c"
+  },
+  {
+    "source_archive": "qtdeclarative-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtdeclarative-everywhere-src-6.8.3/tests/manual/quickcontrols/testbench/fonts/LICENSE.txt",
+    "included_path": "qt-source-notices/qtdeclarative/ed5efb8be119-LICENSE.txt",
+    "sha256": "e882ddf66dd8808b5dc6b8e4eebd80696b3f7064ff2edeae2ea7db2fedffeb7f"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtimageformats/887c1b1050e9-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtimageformats/dac8ccf4b495-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtimageformats/a71d3fa507ca-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtimageformats/dbd63f8927bb-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtimageformats/6a4488ef8d34-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtimageformats/a2c75c788c1b-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/LICENSES/libtiff.txt",
+    "included_path": "qt-source-notices/qtimageformats/e3dcf8139192-libtiff.txt",
+    "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/src/3rdparty/libtiff/COPYRIGHT",
+    "included_path": "qt-source-notices/qtimageformats/bc4db8d2db44-COPYRIGHT",
+    "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/src/3rdparty/libtiff/qt_attribution.json",
+    "included_path": "qt-source-notices/qtimageformats/8600186b8a5f-qt_attribution.json",
+    "sha256": "cfd9d4cf2b46176e99ec545542cd36bd4ca5bbed1eed4e8d79fc2554dfc42ec5"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/src/3rdparty/libwebp/COPYING",
+    "included_path": "qt-source-notices/qtimageformats/eeb1e8e24c7f-COPYING",
+    "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+  },
+  {
+    "source_archive": "qtimageformats-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtimageformats-everywhere-src-6.8.3/src/3rdparty/libwebp/qt_attribution.json",
+    "included_path": "qt-source-notices/qtimageformats/7f6b4b7cd02b-qt_attribution.json",
+    "sha256": "71e8d96e66bf513d831d5451be486e7b81b0efe591ae54d07abb9afeb9e0f809"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/8fa7062a008d-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/CC-BY-4.0.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/b4c10b3de0f9-CC-BY-4.0.txt",
+    "sha256": "0184bb911fad08c751c66ec52d6e4c815497fe3a65249bfddbdcffcf57439171"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/f544645e9203-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/eff367982daa-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/474126b5ac0e-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/afc9c8ac7e0f-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/f12ab8269cfb-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtlanguageserver-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtlanguageserver-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qtlanguageserver/1756739638f6-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qtquicktimeline-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtquicktimeline-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtquicktimeline/48b0814056aa-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtquicktimeline-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtquicktimeline-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtquicktimeline/4644af0ceb53-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtquicktimeline-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtquicktimeline-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtquicktimeline/75a1041f9dee-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtquicktimeline-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtquicktimeline-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtquicktimeline/a5c026667376-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/AML-glslang.txt",
+    "included_path": "qt-source-notices/qtshadertools/d4f153f183aa-AML-glslang.txt",
+    "sha256": "b5545d31e12c303e8ee9a0cc203d0a2a8d6e02729dd450d4cda5f8ff0e1193d0"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/qtshadertools/b92c3abe2a76-Apache-2.0.txt",
+    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtshadertools/4e2bee042d50-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/Bison-exception-2.2.txt",
+    "included_path": "qt-source-notices/qtshadertools/791acbb3f2b9-Bison-exception-2.2.txt",
+    "sha256": "193ff9d6e52b80b654fa9402ff351fd1f9f855381f31062a5b7400fd82409b29"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtshadertools/eaaa2b73a110-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtshadertools/8e3132885a5c-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtshadertools/4d4d018bf4d6-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/GPL-3.0-or-later.txt",
+    "included_path": "qt-source-notices/qtshadertools/c2c9ace98139-GPL-3.0-or-later.txt",
+    "sha256": "1a52218b744fa3a722df8d0477a2041571ec2cecdb9906cf1f626fc1a2cf0d6f"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtshadertools/a1c48f107671-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/LicenseRef-MIT-Khronos-old.txt",
+    "included_path": "qt-source-notices/qtshadertools/f170be4d2270-LicenseRef-MIT-Khronos-old.txt",
+    "sha256": "fbeaca472f4f70e276dd1106ca5097435967a22ad6c1d8200aef7ad9f70aaf3f"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtshadertools/bb0c15f30a54-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/MIT.txt",
+    "included_path": "qt-source-notices/qtshadertools/5a87f3498e64-MIT.txt",
+    "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qtshadertools/5bb01edba313-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/SPIRV-Cross/COPYRIGHT.txt",
+    "included_path": "qt-source-notices/qtshadertools/e0c0e2ceba84-COPYRIGHT.txt",
+    "sha256": "afe3458e2431963def8b2c1520d342566725a07b46344aa34c5d327531bf2873"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/SPIRV-Cross/LICENSE",
+    "included_path": "qt-source-notices/qtshadertools/fe7c73f1bfa6-LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/SPIRV-Cross/qt_attribution.json",
+    "included_path": "qt-source-notices/qtshadertools/068f0d9395c5-qt_attribution.json",
+    "sha256": "b872edccc819552d75ebbf3d997327acf1797a350be02fab0903317fb221dc96"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/glslang/COPYRIGHT.txt",
+    "included_path": "qt-source-notices/qtshadertools/ceb0bac8dbac-COPYRIGHT.txt",
+    "sha256": "7a0986b241205c038dcea76b343dd9b7030a424b644a7d59585200824831dae8"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/glslang/LICENSE.txt",
+    "included_path": "qt-source-notices/qtshadertools/774013cdad37-LICENSE.txt",
+    "sha256": "adb783e734e906d1f46db5df29991dbde84bdb0ceab502ac2febb44fe3c2b5f4"
+  },
+  {
+    "source_archive": "qtshadertools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtshadertools-everywhere-src-6.8.3/src/3rdparty/glslang/qt_attribution.json",
+    "included_path": "qt-source-notices/qtshadertools/43c546afd478-qt_attribution.json",
+    "sha256": "d00282c07cf26aa90884d2bfdf9d897945d2ae4426a67752304e1fecac3eabac"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qtsvg/532c6cc8d80e-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qtsvg/384d25a7a205-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qtsvg/998ade33aa0c-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtsvg/3d64e787e3b8-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qtsvg/e87447c94399-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qtsvg/8d09f40bc01c-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qtsvg/ed24453cb31a-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/src/svg/qt_attribution.json",
+    "included_path": "qt-source-notices/qtsvg/2a74c7857ef2-qt_attribution.json",
+    "sha256": "89c0b12b30ce72d2cda2938875aec15bd47c6c7d8d05f41db9840f94832ccfdd"
+  },
+  {
+    "source_archive": "qtsvg-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qtsvg-everywhere-src-6.8.3/tests/baseline/data/svg_12_testsuite/LICENSE.txt",
+    "included_path": "qt-source-notices/qtsvg/8672f47c3816-LICENSE.txt",
+    "sha256": "635f33fbb460f1731dad45d79dbf2301255f63296d77a064c000f92e2cc79173"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/qttools/ab20f1fa12fe-Apache-2.0.txt",
+    "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qttools/5639f8de4855-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/BSL-1.0.txt",
+    "included_path": "qt-source-notices/qttools/a2cdd8432b81-BSL-1.0.txt",
+    "sha256": "3abd6471b9a9a08d65ce771143f8e278bb4c1aeb10c1c2d476935a6b049653f5"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/CC0-1.0.txt",
+    "included_path": "qt-source-notices/qttools/4cd6e64e2d25-CC0-1.0.txt",
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+    "included_path": "qt-source-notices/qttools/eac240af81a1-GFDL-1.3-no-invariants-only.txt",
+    "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/GPL-2.0-only.txt",
+    "included_path": "qt-source-notices/qttools/29137c0cf651-GPL-2.0-only.txt",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qttools/2d9aefb5bf89-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/LGPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qttools/e3036dc48996-LGPL-3.0-only.txt",
+    "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/LLVM-exception.txt",
+    "included_path": "qt-source-notices/qttools/8d04bafc3abd-LLVM-exception.txt",
+    "sha256": "f717ab4cf953fd1003be7f1b7adc7f54dd8690a7ebfbc2c22710e920071ac486"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qttools/fb6a2a16a8da-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qttools/69834e30668d-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/Apache-2.0.txt",
+    "included_path": "qt-source-notices/qttools/889daa69f967-Apache-2.0.txt",
+    "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qttools/53084597adb2-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qttools/5b755ad83859-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qttools/3645ab2370ab-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/MIT.txt",
+    "included_path": "qt-source-notices/qttools/dcec1e29e498-MIT.txt",
+    "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qttools/bef1e0c39f7e-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/src/3rdparty/litehtml/LICENSE",
+    "included_path": "qt-source-notices/qttools/93925ec1b626-LICENSE",
+    "sha256": "71bd488e77ee821bf38d89e2b8a9c5ebe687553fcae9cefa00a96499792a3e23"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/src/3rdparty/litehtml/src/gumbo/LICENSE",
+    "included_path": "qt-source-notices/qttools/367fe1c26a47-LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/assistant/qlitehtml/src/3rdparty/qt_attribution.json",
+    "included_path": "qt-source-notices/qttools/87c1fa613a3c-qt_attribution.json",
+    "sha256": "079f60f06655a9e762b3a688d106c14cf004163a1edd41dc2d25548d8a853cb9"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/qdoc/catch/qt_attribution.json",
+    "included_path": "qt-source-notices/qttools/f397745d3347-qt_attribution.json",
+    "sha256": "73097224079d268b5201f98e631a07dc3f3a144c63786f154ce62d5fc7c11ae2"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/src/qdoc/qdoc/src/qdoc/clang/AST/qt_attribution.json",
+    "included_path": "qt-source-notices/qttools/3e8faee75427-qt_attribution.json",
+    "sha256": "9f47ba8c1431a53f320e24a272f39bf77fa32cbff61e9fbf9262baa2e9b1a07e"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/tests/auto/qtattributionsscanner/testdata/good/local_license/LICENSE.Id1.txt",
+    "included_path": "qt-source-notices/qttools/19221ee035db-LICENSE.Id1.txt",
+    "sha256": "3827f47858e3fca4ef1326e509513918fa46a9526eb72a5d697f9b0bf9c0fcdc"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/tests/auto/qtattributionsscanner/testdata/good/local_license/LICENSE.Id2.txt",
+    "included_path": "qt-source-notices/qttools/235dbbd2fd11-LICENSE.Id2.txt",
+    "sha256": "3522b9b81a52287f015f0d35573b3f4cdf926ef1febeb0d93ba8d639a252edd2"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/tests/auto/qtattributionsscanner/testdata/good/variants/COPYRIGHT.txt",
+    "included_path": "qt-source-notices/qttools/e42c6619d05e-COPYRIGHT.txt",
+    "sha256": "ff23a4aa54d3eb5d95cced9d96199baff7449dd4198699a08d5690b82300e0e0"
+  },
+  {
+    "source_archive": "qttools-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttools-everywhere-src-6.8.3/tests/manual/qtattributionsscanner/data/LICENSE",
+    "included_path": "qt-source-notices/qttools/520110af9b8a-LICENSE",
+    "sha256": "3417a56f1be5140321a9ba5885434f92417d671e65e28966974947163e5cff0e"
+  },
+  {
+    "source_archive": "qttranslations-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttranslations-everywhere-src-6.8.3/LICENSES/BSD-3-Clause.txt",
+    "included_path": "qt-source-notices/qttranslations/f537ac814da1-BSD-3-Clause.txt",
+    "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+  },
+  {
+    "source_archive": "qttranslations-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttranslations-everywhere-src-6.8.3/LICENSES/GPL-3.0-only.txt",
+    "included_path": "qt-source-notices/qttranslations/d621d2a57d79-GPL-3.0-only.txt",
+    "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "source_archive": "qttranslations-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttranslations-everywhere-src-6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+    "included_path": "qt-source-notices/qttranslations/1da03fe09053-LicenseRef-Qt-Commercial.txt",
+    "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+  },
+  {
+    "source_archive": "qttranslations-everywhere-src-6.8.3.tar.xz",
+    "original_path": "qttranslations-everywhere-src-6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+    "included_path": "qt-source-notices/qttranslations/5b5ecab22ad5-Qt-GPL-exception-1.0.txt",
+    "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+  }
+]

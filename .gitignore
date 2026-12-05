@@ -1,0 +1,12 @@
+.venv/
+vendor/
+runtime/
+__pycache__/
+*.py[cod]
+*.log
+research/python-*-embed-*.zip
+dist/
+build/
+.pytest_cache/
+.idea/
+.vscode/
